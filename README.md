@@ -1,5 +1,5 @@
-## Hi there 👋, I am Tsehay Adugna
-I'm a passionate Software Engineering student @ Bahir Dar University, driven by curiosity and a love for building efficient and meaningful software.
+## Hello , I am Tsehay Adugna
+I'm a passionate Software Engineering student @ Bahir Dar University, driven by curiosity and a love for building efficient and meaningful software. Interested in Full-Stack Development and building practical projects that solve real-world problems.
  
 <!--
 **Tsehayadugna/Tsehayadugna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
